@@ -4,6 +4,8 @@ Please follow the following structure to begin your app. Use the empty `<></>` w
 
 I have not introduced any linting tools at this moment. I will introduce those later, maybe when we switch to TypeScript.
 
+The `Constants` will have things like `primaryColor` and `fontFamily` in it. For now, don't worry too much about it. Later on we will use this file for our main themes.
+
 ```jsx
 import React from 'react';
 import Constants from '../../global_constants/Constants';
